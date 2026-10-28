@@ -11,7 +11,15 @@
     <meta name="keywords" content="@yield('meta_keywords', 'IVF, fertility, clinic, mumbai')">
     <meta name="google-site-verification" content="Hl4G_erBmkmLmhVDw811l22p3-ZKEMjKh9h5TiA4j6o" />
     <link rel="canonical" href="@yield('canonical_url', url()->current())">
-    <link rel="icon" type="image/png" href="{{ asset('assets/images/logo/pearl-logo.png') }}">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
+    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('assets/images/logo/favicon-16x16.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('assets/images/logo/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="48x48" href="{{ asset('assets/images/logo/favicon-48x48.png') }}">
+    <link rel="icon" type="image/png" sizes="96x96" href="{{ asset('assets/images/logo/favicon-96x96.png') }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('assets/images/logo/favicon-192x192.png') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('assets/images/logo/apple-touch-icon.png') }}">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="@yield('og_type', 'website')">

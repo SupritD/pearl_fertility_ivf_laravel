@@ -117,6 +117,199 @@
         ]
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
                     </script>
+    <script type="application/ld+json">
+        {!! json_encode([
+            '@' . 'context' => 'https://schema.org',
+            '@' . 'type' => 'FAQPage',
+            '@' . 'id' => 'https://pearlfertilityandivf.com/pcos-treatment-in-mumbai#faq',
+            'mainEntity' => [
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'What is PCOS and how is it treated?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Polycystic Ovary Syndrome (PCOS) is a hormonal and metabolic condition that can affect menstrual cycles, ovulation, skin health and fertility. Treatment depends on individual symptoms and reproductive goals. It may include lifestyle management, medications to regulate periods, treatment for insulin resistance and fertility treatments when required.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'What are the common symptoms of PCOS in women?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Common PCOS symptoms include irregular or missed periods, acne, excess facial or body hair, scalp hair thinning, weight changes, difficulty with ovulation and difficulty getting pregnant. Symptoms vary from woman to woman, and a medical evaluation is needed for diagnosis.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'What causes PCOS in women?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'The exact cause of PCOS is not fully understood. Factors associated with PCOS include hormonal imbalance, insulin resistance, genetic predisposition and metabolic factors. PCOS can affect women of different body weights.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Can PCOS be treated without surgery?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Yes. Most women with PCOS can be managed without surgery. Treatment may include balanced nutrition, regular physical activity, medications for menstrual irregularities, management of insulin resistance and fertility medication when needed. The treatment plan depends on individual health needs.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Is surgery necessary for PCOS treatment?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'No. Surgery is not routinely required for PCOS. In selected women with PCOS-related infertility who do not respond to appropriate ovulation-induction medication, laparoscopic ovarian drilling may be considered after discussing its benefits, risks and alternatives.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'What is laparoscopic ovarian drilling for PCOS?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Laparoscopic ovarian drilling is a minimally invasive surgical procedure that may be considered for selected women with PCOS-related anovulatory infertility when medical treatment has not been successful. It aims to help restore ovulation in appropriate cases.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Is laparoscopic ovarian drilling a permanent cure for PCOS?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'No. Laparoscopic ovarian drilling is not a permanent cure for PCOS. It is a fertility-related procedure that may help improve ovulation in selected women. Long-term PCOS management may still be required.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Can PCOS cause infertility?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Yes. PCOS can cause irregular or absent ovulation, which may make conception more difficult. However, many women with PCOS conceive naturally or with appropriate fertility treatment. An individual fertility assessment can help identify suitable options.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Can I get pregnant naturally with PCOS?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Yes. Many women with PCOS become pregnant naturally. Some may need treatment to improve or induce ovulation. The chances of conception depend on ovulation, age, reproductive health and other fertility factors.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'What is the first-line fertility treatment for PCOS?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'For women with PCOS-related anovulatory infertility and no other infertility factors, letrozole is recommended as first-line pharmacological ovulation induction. A fertility specialist should assess the patient before recommending treatment.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Do all women with PCOS need IVF treatment?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'No. IVF is not necessary for every woman with PCOS. Many women conceive naturally or with ovulation-induction treatment. IVF may be considered when other fertility treatments have not worked or when additional infertility factors make it appropriate.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Can PCOS cause irregular periods?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Yes. PCOS can interfere with regular ovulation, resulting in delayed, irregular or missed menstrual periods. A gynecologist can evaluate menstrual changes and recommend suitable treatment.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Can PCOS be cured permanently?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'PCOS is generally a long-term hormonal and metabolic condition rather than a condition with a guaranteed permanent cure. However, symptoms and associated health risks can often be managed through individualized treatment, lifestyle changes and regular medical follow-up.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Which doctor should I consult for PCOS treatment in Mumbai?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'A qualified gynecologist can evaluate PCOS symptoms, menstrual irregularities and hormonal concerns. Women experiencing difficulty conceiving may also benefit from an assessment by a fertility specialist. At Pearl Fertility & IVF in Kandivali West, Mumbai, Dr. Pritimala Kadam provides gynecological and infertility-related care.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'How can lifestyle changes help manage PCOS?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Lifestyle management can support PCOS care. Regular physical activity, balanced nutrition, adequate sleep, stress management and sustainable weight management where appropriate may improve metabolic health and help manage some symptoms. Lifestyle changes should complement medical care when required.'
+                    ]
+                ]
+            ]
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+    </script>
+    <script type="application/ld+json">
+        {!! json_encode([
+            '@' . 'context' => 'https://schema.org',
+            '@' . 'type' => 'MedicalWebPage',
+            '@' . 'id' => 'https://pearlfertilityandivf.com/pcos-treatment-in-mumbai#medicalwebpage',
+            'url' => 'https://pearlfertilityandivf.com/pcos-treatment-in-mumbai',
+            'name' => 'PCOS Treatment in Mumbai | Pearl Fertility & IVF',
+            'description' => 'Explore PCOS treatment in Mumbai at Pearl Fertility & IVF. Learn about PCOS symptoms, causes, diagnosis, lifestyle management, medications and fertility treatment options.',
+            'inLanguage' => 'en-IN',
+            'about' => [
+                '@' . 'type' => 'MedicalCondition',
+                'name' => 'Polycystic Ovary Syndrome',
+                'alternateName' => [
+                    'PCOS',
+                    'PCOD',
+                    'Polycystic Ovarian Disease'
+                ],
+                'associatedAnatomy' => [
+                    '@' . 'type' => 'AnatomicalStructure',
+                    'name' => 'Ovaries'
+                ],
+                'signOrSymptom' => [
+                    [
+                        '@' . 'type' => 'MedicalSymptom',
+                        'name' => 'Irregular menstrual periods'
+                    ],
+                    [
+                        '@' . 'type' => 'MedicalSymptom',
+                        'name' => 'Acne'
+                    ],
+                    [
+                        '@' . 'type' => 'MedicalSymptom',
+                        'name' => 'Excess facial or body hair'
+                    ],
+                    [
+                        '@' . 'type' => 'MedicalSymptom',
+                        'name' => 'Difficulty with ovulation'
+                    ],
+                    [
+                        '@' . 'type' => 'MedicalSymptom',
+                        'name' => 'Difficulty getting pregnant'
+                    ],
+                    [
+                        '@' . 'type' => 'MedicalSymptom',
+                        'name' => 'Weight gain'
+                    ]
+                ]
+            ],
+            'mainEntity' => [
+                '@' . 'type' => 'MedicalCondition',
+                'name' => 'Polycystic Ovary Syndrome',
+                'alternateName' => 'PCOS'
+            ],
+            'publisher' => [
+                '@' . 'type' => 'MedicalOrganization',
+                'name' => 'Pearl Fertility & IVF',
+                'url' => 'https://pearlfertilityandivf.com/'
+            ],
+            'specialty' => [
+                '@' . 'type' => 'MedicalSpecialty',
+                'name' => 'Gynecology'
+            ]
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+    </script>
 @endsection
 
 @section('content')
@@ -838,7 +1031,7 @@
     </section>
 
     <!-- Frequently Asked Questions (FAQs) Section -->
-    <section class="py-5 bg-pink-subtle border-top">
+    <section class="py-5 bg-pink-subtle border-top" id="faq">
         <div class="container py-4">
             <div class="text-center mb-5">
                 <h6 class="text-pink fw-bold text-uppercase mb-2" style="font-size: 0.85rem; letter-spacing: 1px;">Got

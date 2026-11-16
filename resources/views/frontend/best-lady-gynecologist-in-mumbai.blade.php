@@ -4,6 +4,183 @@
 @section('meta_description', 'Consult Dr. Pritimala Kadam, one of the best lady gynecologists in Mumbai. Expert care for pregnancy, PCOS, infertility, IVF & women’s health. Book appointment.')
 @section('meta_keywords', 'Best lady gynecologist in Mumbai, Best lady gynecologist in goregaon, Best lady gynecologist in malad, Best lady gynecologist in kandivali, Best lady gynecologist in borivali, Best lady gynecologist in dahisar')
 
+@section('schema_markup')
+    <script type="application/ld+json">
+        {!! json_encode([
+            '@' . 'context' => 'https://schema.org',
+            '@' . 'type' => 'FAQPage',
+            '@' . 'id' => 'https://pearlfertilityandivf.com/best-lady-gynecologist-in-mumbai#faq',
+            'mainEntity' => [
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Who is the best lady gynecologist in Mumbai?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Choosing a lady gynecologist in Mumbai depends on qualifications, clinical experience, medical expertise and communication style. Dr. Pritimala Gangurde Kadam at Pearl Fertility & IVF has 15 years of total professional experience in gynecology and fertility care. She is also the owner of Pearl Fertility & IVF.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'How can I find an experienced lady gynecologist in Mumbai?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => "When choosing an experienced lady gynecologist in Mumbai, check the doctor's medical qualifications, professional experience, clinical interests, medical registration and experience in treating your specific concern. You should also consider the clinic's location, available services and the doctor's approach to patient care."
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'What conditions does a lady gynecologist treat?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => "A lady gynecologist can evaluate and manage various women's health conditions, including irregular periods, PCOS, menstrual pain, hormonal concerns, ovarian cysts, reproductive health problems, infertility and menopause-related symptoms. Treatment depends on the patient's diagnosis and medical history."
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Can Dr. Pritimala Gangurde Kadam help with infertility and IVF treatment?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Yes. Dr. Pritimala Gangurde Kadam is a gynecologist and infertility specialist with 15 years of total professional experience. At Pearl Fertility & IVF in Mumbai, patients can explore infertility evaluation and assisted reproductive treatment options, including IVF and IUI, depending on their medical needs.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Does a lady gynecologist in Mumbai provide PCOS treatment?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => "Yes. A gynecologist can evaluate PCOS-related concerns such as irregular menstrual cycles, hormonal changes, acne and ovulation difficulties. Management may include lifestyle guidance, medication and fertility support, depending on the patient's symptoms and reproductive goals."
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'When should I visit a lady gynecologist?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'You should consider consulting a gynecologist if you experience persistent irregular periods, unusually heavy menstrual bleeding, severe pelvic pain, unusual vaginal discharge, hormonal concerns or difficulty conceiving. Severe pain or heavy bleeding accompanied by dizziness requires urgent medical assessment.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Can I consult a lady gynecologist for pregnancy planning?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Yes. A gynecologist can provide preconception guidance, review your medical and reproductive history, recommend appropriate investigations and discuss ways to support a healthy pregnancy. Women with known reproductive health concerns may benefit from an earlier consultation.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'What is the difference between a gynecologist and a fertility specialist?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => "A gynecologist focuses on women's reproductive health, including menstrual, hormonal and reproductive conditions. A fertility specialist focuses on evaluating and managing difficulties with conception. Some doctors, such as Dr. Pritimala Gangurde Kadam at Pearl Fertility & IVF, have expertise in both gynecology and infertility care."
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Does Pearl Fertility & IVF offer fertility treatment in Mumbai?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Yes. Pearl Fertility & IVF in Kandivali West, Mumbai, offers fertility-related services including infertility evaluation, IVF, IUI and ICSI. Treatment options are discussed according to the couple\'s medical history, investigations and individual fertility requirements.'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Question',
+                    'name' => 'Where is Pearl Fertility & IVF located in Mumbai?',
+                    'acceptedAnswer' => [
+                        '@' . 'type' => 'Answer',
+                        'text' => 'Pearl Fertility & IVF is located at First Floor, Kanyakumari Heights, Bandar Pakhadi Road, off New Link Road, Kandivali West, Maharashtra Nagar, Mumbai, Maharashtra 400067. The clinic provides gynecological and fertility-related services.'
+                    ]
+                ]
+            ]
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+    </script>
+    <script type="application/ld+json">
+        {!! json_encode([
+            '@' . 'context' => 'https://schema.org',
+            '@' . 'graph' => [
+                [
+                    '@' . 'type' => 'MedicalWebPage',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/best-lady-gynecologist-in-mumbai#webpage',
+                    'url' => 'https://pearlfertilityandivf.com/best-lady-gynecologist-in-mumbai',
+                    'name' => 'Best Lady Gynecologist in Mumbai | Dr. Pritimala Kadam',
+                    'description' => 'Looking for a lady gynecologist in Mumbai? Meet Dr. Pritimala Kadam, an experienced gynecologist and infertility specialist with 15 years of professional experience and owner of Pearl Fertility & IVF.',
+                    'inLanguage' => 'en-IN',
+                    'mainEntity' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/best-lady-gynecologist-in-mumbai#doctor'
+                    ],
+                    'about' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/best-lady-gynecologist-in-mumbai#doctor'
+                    ],
+                    'publisher' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#clinic'
+                    ],
+                    'specialty' => [
+                        '@' . 'type' => 'MedicalSpecialty',
+                        'name' => 'Gynecology'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Person',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/best-lady-gynecologist-in-mumbai#doctor',
+                    'name' => 'Dr. Pritimala Kadam',
+                    'honorificPrefix' => 'Dr.',
+                    'jobTitle' => 'Gynecologist and Infertility Specialist',
+                    'description' => 'Dr. Pritimala Kadam is a gynecologist and infertility specialist with 15 years of total professional experience and the owner of Pearl Fertility & IVF in Mumbai.',
+                    'hasOccupation' => [
+                        '@' . 'type' => 'Occupation',
+                        'name' => 'Gynecologist and Infertility Specialist',
+                        'experienceRequirements' => '15 years of professional experience'
+                    ],
+                    'hasCredential' => [
+                        [
+                            '@' . 'type' => 'EducationalOccupationalCredential',
+                            'name' => 'MBBS'
+                        ],
+                        [
+                            '@' . 'type' => 'EducationalOccupationalCredential',
+                            'name' => 'DNB in Obstetrics and Gynaecology'
+                        ]
+                    ],
+                    'knowsAbout' => [
+                        'Gynecology',
+                        "Women's Reproductive Health",
+                        'Infertility Evaluation',
+                        'IVF Treatment',
+                        'IUI Treatment',
+                        'PCOS Treatment',
+                        'Reproductive Medicine',
+                        'Fertility Preservation'
+                    ],
+                    'worksFor' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#clinic'
+                    ],
+                    'owns' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#clinic'
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'MedicalClinic',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#clinic',
+                    'name' => 'Pearl Fertility & IVF',
+                    'url' => 'https://pearlfertilityandivf.com/',
+                    'medicalSpecialty' => [
+                        'Gynecology',
+                        'Reproductive Medicine'
+                    ],
+                    'address' => [
+                        '@' . 'type' => 'PostalAddress',
+                        'streetAddress' => 'First Floor, Kanyakumari Heights, Bandar Pakhadi Road, Off New Link Road, Kandivali West, Maharashtra Nagar',
+                        'addressLocality' => 'Mumbai',
+                        'addressRegion' => 'Maharashtra',
+                        'postalCode' => '400067',
+                        'addressCountry' => 'IN'
+                    ]
+                ]
+            ]
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+    </script>
+@endsection
+
 @section('content')
 
     <!-- Page Banner -->
@@ -29,7 +206,7 @@
         <div class="container py-4">
 
             <!-- Doctor 1 -->
-            <div class="row align-items-center mb-5 pb-5 border-bottom border-white">
+            <div class="row align-items-center mb-5 pb-5 border-bottom border-white" id="doctor">
                 <div class="col-lg-3 text-center mb-4 mb-lg-0">
                     <img src="{{ asset('assets/images/Dr-Pritimala-Gangurde-Kadam.jpg') }}"
                         class="img-fluid rounded-circle border border-5 border-white shadow-sm" style="max-width: 250px;"
@@ -541,7 +718,7 @@
     </section>
 
     <!-- Frequently Asked Questions (FAQs) Section -->
-    <section class="py-5 bg-white border-top">
+    <section class="py-5 bg-white border-top" id="faq">
         <div class="container py-4">
             <div class="text-center mb-5">
                 <h6 class="text-pink fw-bold text-uppercase mb-2" style="font-size: 0.85rem; letter-spacing: 1px;">Got
@@ -566,9 +743,10 @@
                             <div id="faqCollapse1" class="accordion-collapse collapse show" aria-labelledby="faqHeading1"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Choosing the best lady gynecologist in Mumbai depends on the doctor's qualifications,
-                                    clinical experience &amp; communication style. Dr. Pritimala Gangurde Kadam at Pearl
-                                    Fertility &amp; IVF has over 15 years of experience in gynecology &amp; fertility care.
+                                    Choosing a lady gynecologist in Mumbai depends on qualifications, clinical experience,
+                                    medical expertise and communication style. Dr. Pritimala Gangurde Kadam at Pearl Fertility
+                                    &amp; IVF has 15 years of total professional experience in gynecology and fertility care.
+                                    She is also the owner of Pearl Fertility &amp; IVF.
                                 </div>
                             </div>
                         </div>
@@ -585,10 +763,10 @@
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Look for a qualified gynecologist with relevant clinical experience, appropriate medical
-                                    registration &amp; expertise in your specific concern. You can also consider the
-                                    clinic's location, available services &amp; how comfortably the doctor addresses your
-                                    questions.
+                                    When choosing an experienced lady gynecologist in Mumbai, check the doctor's medical
+                                    qualifications, professional experience, clinical interests, medical registration and
+                                    experience in treating your specific concern. You should also consider the clinic's
+                                    location, available services and the doctor's approach to patient care.
                                 </div>
                             </div>
                         </div>
@@ -605,9 +783,10 @@
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    A lady gynecologist can evaluate &amp; manage various women's health concerns, including
-                                    irregular periods, PCOS, menstrual pain, hormonal concerns, reproductive health issues
-                                    &amp; menopause-related symptoms.
+                                    A lady gynecologist can evaluate and manage various women's health conditions, including
+                                    irregular periods, PCOS, menstrual pain, hormonal concerns, ovarian cysts, reproductive
+                                    health problems, infertility and menopause-related symptoms. Treatment depends on the
+                                    patient's diagnosis and medical history.
                                 </div>
                             </div>
                         </div>
@@ -618,15 +797,16 @@
                                 <button class="accordion-button collapsed fw-bold text-dark bg-light py-3 px-4 shadow-none"
                                     type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4"
                                     aria-expanded="false" aria-controls="faqCollapse4">
-                                    4. Can Dr. Pritimala Gangurde Kadam help with infertility &amp; IVF treatment?
+                                    4. Can Dr. Pritimala Gangurde Kadam help with infertility and IVF treatment?
                                 </button>
                             </h2>
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Dr. Pritimala Gangurde Kadam is an experienced gynecologist &amp; fertility expert. At
-                                    Pearl Fertility &amp; IVF, patients can explore infertility evaluation &amp; assisted
-                                    reproductive treatment options, including IVF.
+                                    Yes. Dr. Pritimala Gangurde Kadam is a gynecologist and infertility specialist with 15
+                                    years of total professional experience. At Pearl Fertility &amp; IVF in Mumbai, patients
+                                    can explore infertility evaluation and assisted reproductive treatment options, including
+                                    IVF and IUI, depending on their medical needs.
                                 </div>
                             </div>
                         </div>
@@ -643,10 +823,10 @@
                             <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Yes. Gynecologists can assess PCOS-related concerns, such as irregular menstrual cycles,
-                                    hormonal changes &amp; ovulation difficulties. Treatment may include lifestyle guidance,
-                                    medication or fertility support, depending on the patient's symptoms &amp; reproductive
-                                    goals.
+                                    Yes. A gynecologist can evaluate PCOS-related concerns such as irregular menstrual
+                                    cycles, hormonal changes, acne and ovulation difficulties. Management may include
+                                    lifestyle guidance, medication and fertility support, depending on the patient's
+                                    symptoms and reproductive goals.
                                 </div>
                             </div>
                         </div>
@@ -663,10 +843,10 @@
                             <div id="faqCollapse6" class="accordion-collapse collapse" aria-labelledby="faqHeading6"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Consider consulting a gynecologist if you experience persistent irregular periods,
-                                    unusually heavy menstrual bleeding, pelvic pain, unusual vaginal discharge or difficulty
-                                    conceiving. Severe pain or heavy bleeding accompanied by dizziness requires urgent
-                                    medical assessment.
+                                    You should consider consulting a gynecologist if you experience persistent irregular
+                                    periods, unusually heavy menstrual bleeding, severe pelvic pain, unusual vaginal
+                                    discharge, hormonal concerns or difficulty conceiving. Severe pain or heavy bleeding
+                                    accompanied by dizziness requires urgent medical assessment.
                                 </div>
                             </div>
                         </div>
@@ -683,10 +863,10 @@
                             <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Yes. A gynecologist can provide preconception guidance, review relevant medical history,
-                                    discuss recommended investigations &amp; advise on steps that may support a healthy
-                                    pregnancy. Women with known reproductive health concerns may benefit from an earlier
-                                    consultation.
+                                    Yes. A gynecologist can provide preconception guidance, review your medical and
+                                    reproductive history, recommend appropriate investigations and discuss ways to support a
+                                    healthy pregnancy. Women with known reproductive health concerns may benefit from an
+                                    earlier consultation.
                                 </div>
                             </div>
                         </div>
@@ -697,16 +877,16 @@
                                 <button class="accordion-button collapsed fw-bold text-dark bg-light py-3 px-4 shadow-none"
                                     type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse8"
                                     aria-expanded="false" aria-controls="faqCollapse8">
-                                    8. What is the difference between a gynecologist &amp; a fertility specialist?
+                                    8. What is the difference between a gynecologist and a fertility specialist?
                                 </button>
                             </h2>
                             <div id="faqCollapse8" class="accordion-collapse collapse" aria-labelledby="faqHeading8"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    A gynecologist focuses on women's reproductive &amp; reproductive-organ health,
-                                    including menstrual &amp; hormonal concerns. A fertility specialist focuses specifically
-                                    on evaluating &amp; managing difficulties with conception. Dr Pritimala Gangurde Kadam
-                                    at Pearl fertility &amp; IVF expertise in both areas.
+                                    A gynecologist focuses on women's reproductive health, including menstrual, hormonal and
+                                    reproductive conditions. A fertility specialist focuses on evaluating and managing
+                                    difficulties with conception. Some doctors, such as Dr. Pritimala Gangurde Kadam at Pearl
+                                    Fertility &amp; IVF, have expertise in both gynecology and infertility care.
                                 </div>
                             </div>
                         </div>
@@ -723,9 +903,10 @@
                             <div id="faqCollapse9" class="accordion-collapse collapse" aria-labelledby="faqHeading9"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Pearl Fertility &amp; IVF provides fertility-related services in Mumbai. Patients can
-                                    explore the clinic's available treatment options, including IVF &amp; IUI, &amp; discuss
-                                    their suitability with the treating medical team.
+                                    Yes. Pearl Fertility &amp; IVF in Kandivali West, Mumbai, offers fertility-related
+                                    services including infertility evaluation, IVF, IUI and ICSI. Treatment options are
+                                    discussed according to the couple's medical history, investigations and individual
+                                    fertility requirements.
                                 </div>
                             </div>
                         </div>
@@ -742,9 +923,9 @@
                             <div id="faqCollapse10" class="accordion-collapse collapse" aria-labelledby="faqHeading10"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body px-4 py-3 text-muted lh-lg bg-white border-top">
-                                    Pearl Fertility &amp; IVF is located in Kandivali West, Mumbai. Patients looking for a
-                                    lady gynecologist in Mumbai can review the clinic's website for its current address,
-                                    directions &amp; service information.
+                                    Pearl Fertility &amp; IVF is located at First Floor, Kanyakumari Heights, Bandar Pakhadi
+                                    Road, off New Link Road, Kandivali West, Maharashtra Nagar, Mumbai, Maharashtra 400067.
+                                    The clinic provides gynecological and fertility-related services.
                                 </div>
                             </div>
                         </div>

@@ -1,5 +1,204 @@
 @extends('frontend.layouts.master')
 
+@section('schema_markup')
+    <script type="application/ld+json">
+        {!! json_encode([
+            '@' . 'context' => 'https://schema.org',
+            '@' . 'graph' => [
+                [
+                    '@' . 'type' => 'MedicalOrganization',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#organization',
+                    'name' => 'Pearl Fertility & IVF',
+                    'url' => 'https://pearlfertilityandivf.com/',
+                    'description' => 'Pearl Fertility & IVF is a fertility and reproductive healthcare organization established in 2017, providing fertility evaluation, IVF, IUI, ICSI and other reproductive healthcare services in Mumbai.',
+                    'foundingDate' => '2017',
+                    'email' => 'pearlfertilitynivf@gmail.com',
+                    'telephone' => '+91-9022920663',
+                    'employee' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#dr-pritimala'
+                    ],
+                    'subOrganization' => [
+                        [
+                            '@' . 'id' => 'https://pearlfertilityandivf.com/#kandivali-clinic'
+                        ],
+                        [
+                            '@' . 'id' => 'https://pearlfertilityandivf.com/#borivali-clinic'
+                        ]
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'MedicalClinic',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#kandivali-clinic',
+                    'name' => 'Pearl Fertility & IVF - Kandivali Centre',
+                    'url' => 'https://pearlfertilityandivf.com/',
+                    'parentOrganization' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'telephone' => '+91-8779580308',
+                    'email' => 'pearlfertilitynivf@gmail.com',
+                    'address' => [
+                        '@' . 'type' => 'PostalAddress',
+                        'streetAddress' => 'First Floor, Kanyakumari Heights, Bandar Pakhadi Road, Off New Link Road, Maharashtra Nagar, Kandivali West',
+                        'addressLocality' => 'Mumbai',
+                        'addressRegion' => 'Maharashtra',
+                        'postalCode' => '400067',
+                        'addressCountry' => 'IN'
+                    ],
+                    'openingHoursSpecification' => [
+                        [
+                            '@' . 'type' => 'OpeningHoursSpecification',
+                            'dayOfWeek' => [
+                                'Monday',
+                                'Tuesday',
+                                'Wednesday',
+                                'Thursday',
+                                'Friday',
+                                'Saturday'
+                            ],
+                            'opens' => '08:00',
+                            'closes' => '21:00'
+                        ],
+                        [
+                            '@' . 'type' => 'OpeningHoursSpecification',
+                            'dayOfWeek' => 'Sunday',
+                            'opens' => '10:00',
+                            'closes' => '12:00'
+                        ]
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'MedicalClinic',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#borivali-clinic',
+                    'name' => 'Pearl Fertility & IVF - Borivali Centre',
+                    'parentOrganization' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'telephone' => '+91-9022920663',
+                    'email' => 'pearlfertilitynivf@gmail.com',
+                    'address' => [
+                        '@' . 'type' => 'PostalAddress',
+                        'streetAddress' => '1st Floor, Gorai Matru Ashish Society, B-Wing, Opposite Azra Bank, RSC Road Number 52, Gorai 2, Borivali West',
+                        'addressLocality' => 'Mumbai',
+                        'addressRegion' => 'Maharashtra',
+                        'postalCode' => '400092',
+                        'addressCountry' => 'IN'
+                    ],
+                    'openingHoursSpecification' => [
+                        [
+                            '@' . 'type' => 'OpeningHoursSpecification',
+                            'dayOfWeek' => [
+                                'Monday',
+                                'Tuesday',
+                                'Wednesday',
+                                'Thursday',
+                                'Friday',
+                                'Saturday'
+                            ],
+                            'opens' => '08:00',
+                            'closes' => '21:00'
+                        ],
+                        [
+                            '@' . 'type' => 'OpeningHoursSpecification',
+                            'dayOfWeek' => 'Sunday',
+                            'opens' => '10:00',
+                            'closes' => '12:00'
+                        ]
+                    ]
+                ],
+                [
+                    '@' . 'type' => 'Person',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#dr-pritimala',
+                    'name' => 'Dr. Pritimala Gangurde Kadam',
+                    'honorificPrefix' => 'Dr.',
+                    'jobTitle' => 'Gynecologist and Infertility Specialist',
+                    'description' => 'Dr. Pritimala Gangurde Kadam is the owner of Pearl Fertility & IVF and a gynecologist and infertility specialist with 15 years of total professional experience.',
+                    'hasCredential' => [
+                        [
+                            '@' . 'type' => 'EducationalOccupationalCredential',
+                            'name' => 'MBBS'
+                        ],
+                        [
+                            '@' . 'type' => 'EducationalOccupationalCredential',
+                            'name' => 'DNB in Obstetrics and Gynaecology'
+                        ],
+                        [
+                            '@' . 'type' => 'EducationalOccupationalCredential',
+                            'name' => 'Masters in Reproductive Medicine and IVF, London'
+                        ],
+                        [
+                            '@' . 'type' => 'EducationalOccupationalCredential',
+                            'name' => 'Postgraduate Training in Reproductive Medicine (ACOG)'
+                        ],
+                        [
+                            '@' . 'type' => 'EducationalOccupationalCredential',
+                            'name' => 'Diploma in IVF and Reproductive Medicine, Germany'
+                        ]
+                    ],
+                    'knowsAbout' => [
+                        'Gynecology',
+                        'Infertility Evaluation',
+                        'IVF Treatment',
+                        'IUI Treatment',
+                        'ICSI Treatment',
+                        'PCOS',
+                        'Reproductive Medicine',
+                        "Women's Reproductive Health"
+                    ],
+                    'worksFor' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'owns' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'url' => 'https://pearlfertilityandivf.com/doctor'
+                ],
+                [
+                    '@' . 'type' => 'WebSite',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#website',
+                    'url' => 'https://pearlfertilityandivf.com/',
+                    'name' => 'Pearl Fertility & IVF',
+                    'publisher' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'inLanguage' => 'en-IN'
+                ],
+                [
+                    '@' . 'type' => 'WebPage',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#webpage',
+                    'url' => 'https://pearlfertilityandivf.com/',
+                    'name' => 'Pearl Fertility & IVF | Fertility Clinic in Mumbai',
+                    'description' => 'Discover fertility and reproductive healthcare services at Pearl Fertility & IVF, with centres in Kandivali and Borivali, Mumbai.',
+                    'isPartOf' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#website'
+                    ],
+                    'about' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'mainEntity' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'publisher' => [
+                        '@' . 'id' => 'https://pearlfertilityandivf.com/#organization'
+                    ],
+                    'inLanguage' => 'en-IN'
+                ],
+                [
+                    '@' . 'type' => 'BreadcrumbList',
+                    '@' . 'id' => 'https://pearlfertilityandivf.com/#breadcrumb',
+                    'itemListElement' => [
+                        [
+                            '@' . 'type' => 'ListItem',
+                            'position' => 1,
+                            'name' => 'Home',
+                            'item' => 'https://pearlfertilityandivf.com/'
+                        ]
+                    ]
+                ]
+            ]
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+    </script>
+@endsection
+
 @section('content')
     <!-- Banner Slider (SwiperJS) -->
 

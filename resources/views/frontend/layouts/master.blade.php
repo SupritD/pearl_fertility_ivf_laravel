@@ -57,7 +57,7 @@
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-3WYDS5F308"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', 'G-3WYDS5F308');
     </script>
@@ -96,6 +96,49 @@
             @endauth
         </div>
     @endif
+
+    <!-- Floating Action Buttons (Bottom Left: WhatsApp & Call) -->
+    <div class="floating-contact-buttons" aria-label="Contact options">
+        <a href="https://wa.me/918779580308?text={{ rawurlencode('Hello, I would like to enquire about consultation and treatments at Pearl Fertility & IVF.') }}"
+            target="_blank" rel="noopener noreferrer"
+            class="btn btn-floating btn-floating-whatsapp" aria-label="Chat with us on WhatsApp"
+            title="Chat with us on WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <a href="tel:+918779580308" class="btn btn-floating btn-floating-call" aria-label="Call Us Now"
+            title="Call Us Now">
+            <i class="bi bi-telephone-fill"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button (Bottom Right) -->
+    <button type="button" id="scrollToTopBtn" class="btn btn-scroll-top" aria-label="Scroll to top"
+        title="Scroll to top">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- Scroll to Top Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const scrollBtn = document.getElementById('scrollToTopBtn');
+            if (scrollBtn) {
+                window.addEventListener('scroll', function () {
+                    if (window.scrollY > 300) {
+                        scrollBtn.classList.add('show');
+                    } else {
+                        scrollBtn.classList.remove('show');
+                    }
+                }, { passive: true });
+
+                scrollBtn.addEventListener('click', function () {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+        });
+    </script>
 </body>
 
 </html>
